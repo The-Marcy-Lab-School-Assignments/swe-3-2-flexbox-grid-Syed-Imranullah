@@ -100,3 +100,22 @@ section{
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+@media (min-width: 1200px) {
+  .product-grid figure {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+figcaption{
+  font-weight: bold;
+}
+
+footer{
+  margin-top: 40px;
+}
+
+.sidebar li:hover{
+  text-decoration: underline;
+  cursor: pointer;
+}
