@@ -23,6 +23,11 @@ header {
   border-bottom: 1px solid #d1d1d1;
 }
 
+header {
+  display: flex;
+  align-items: center;
+}
+
 nav > a {
   font-size: 1.3rem;
   text-decoration: none;
@@ -38,27 +43,11 @@ header > input {
   padding: 10px 20px;
 }
 
-footer {
-  border-top: 1px solid #d1d1d1;
-  padding-top: 20px;
-} 
-
-/* ================================ */
-/* Add your CSS below this line */
-/* ================================ */
-
-
-
-header {
-  display: flex;
-  align-items: center;
-}
-
 .header-nav {
   display: flex;
   justify-content: center;
   gap: 20px;
-  flex: 1; 
+  flex: 1;
 }
 
 h1 {
@@ -66,57 +55,54 @@ h1 {
   margin-bottom: 40px;
 }
 
-.sidebar{
-display: flex;
-flex-direction: column;
-gap: 10px;
-margin-right: 40px;
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-right: 40px;
 }
 
-section{
+.sidebar li:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+section {
   display: flex;
 }
 
-.product-grid figure {
+.product-grid {
+  flex: 1;
   display: grid;
   grid-template-columns: 1fr;
   gap: 20px;
 }
 
-.product-card {
-  display: flex;
-  flex-direction: column;
-  gap: 5px
-}
-
+/* Responsive Grid */
 @media (min-width: 768px) {
-  .product-grid figure {
-    grid-template-columns: repeat(2, 1fr); 
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (min-width: 992px) {
-  .product-grid figure {
+  .product-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 }
 
 @media (min-width: 1200px) {
-  .product-grid figure {
+  .product-grid {
     grid-template-columns: repeat(4, 1fr);
   }
 }
 
-figcaption{
+figcaption {
   font-weight: bold;
 }
 
-footer{
+footer {
+  border-top: 1px solid #d1d1d1;
+  padding-top: 20px;
   margin-top: 40px;
 }
-
-.sidebar li:hover{
-  text-decoration: underline;
-  cursor: pointer;
-}
-
